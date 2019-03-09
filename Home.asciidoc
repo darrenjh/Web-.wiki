@@ -16,10 +16,12 @@ http://edu.51cto.com/lesson/id-14895.html
 二、html+css+JavaScript 4月份
 #一个礼拜复习3月份的东西，下面的是视频课程。#
 http://edu.51cto.com/course/course_id-166-page-1.html
-四、jQuery 5月份
 
-五、vue框架学习 6月份
 
-六、BootStap7月份
+三、jQuery 5月份
 
-七、复习 8月份
+四、vue框架学习 6月份
+
+五、BootStap7月份
+
+六、复习 8月份
